@@ -53,6 +53,7 @@ The analysis is designed to support five key management decisions.
 - Marketing and Campaign Management Teams
 - Finance and Business Planning Teams
 - Customer Analytics and Data Science Teams
+
 ## 5. Analytical Questions
 
 The project investigates the following questions.
@@ -276,3 +277,4 @@ Raw datasets and local database files are excluded from version control.
 MSc Data Science Candidate | BSc Statistics
 
 [GitHub Profile](https://github.com/kengobo)
+
