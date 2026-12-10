@@ -179,3 +179,25 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+# Raw banking datasets
+data/raw/*
+!data/raw/.gitkeep
+
+# DuckDB database files
+*.duckdb
+*.duckdb.wal
+
+# Python virtual environment
+.venv/
+
+# Environment variables and credentials
+.env
+profiles.yml
+
+# dbt generated files
+target/
+dbt_packages/
+logs/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
